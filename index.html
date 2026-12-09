@@ -91,8 +91,9 @@ button,input,select,textarea{font:inherit;color:inherit}
 .btn svg{width:1.1em;height:1.1em;flex:none}
 
 /* ---------- header ---------- */
-.site-header{position:fixed;top:0;left:0;right:0;z-index:90;transition:box-shadow .2s;background:rgba(242,102,28,.92);backdrop-filter:saturate(1.3) blur(8px);-webkit-backdrop-filter:saturate(1.3) blur(8px)}
-.site-header.scrolled{box-shadow:0 8px 24px -12px rgba(0,0,0,.45)}
+.site-header{position:fixed;top:0;left:0;right:0;z-index:90}
+.site-header::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(242,102,28,.92);backdrop-filter:saturate(1.3) blur(8px);-webkit-backdrop-filter:saturate(1.3) blur(8px)}
+.site-header.scrolled{box-shadow:none}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
 .brand{position:relative;z-index:2;display:flex;align-items:flex-start;align-self:flex-start;height:72px}
 .brand img{position:relative;z-index:2;height:80px;width:auto;aspect-ratio:640/553;margin-top:10px}
@@ -452,7 +453,7 @@ footer{background:#0e0e0e;color:var(--cream);padding:46px 0 30px}
 <!-- ============ HEADER ============ -->
 <header class="site-header">
   <div class="wrap">
-    <a href="#top" class="brand" aria-label="צליל העמק – לראש העמוד"><img src="logo-dark.webp" alt="צליל העמק – שירותי הגברה ותאורה" width="640" height="553"><span class="brand-bump" aria-hidden="true"><svg class="shade" viewBox="0 0 230 48" preserveAspectRatio="none"><defs><filter id="bumpBlur" x="-30%" y="-60%" width="160%" height="280%"><feGaussianBlur stdDeviation="7"/></filter><mask id="bumpMask" maskUnits="userSpaceOnUse" x="-60" y="0" width="350" height="120"><rect x="-60" y="0" width="350" height="120" fill="#fff"/><path d="M0 0 C52 0 46 48 115 48 C184 48 178 0 230 0 Z" fill="#000"/></mask></defs><g mask="url(#bumpMask)"><path d="M0 0 C52 0 46 48 115 48 C184 48 178 0 230 0 Z" transform="translate(0 7)" fill="rgba(0,0,0,.42)" filter="url(#bumpBlur)"/></g></svg><span class="fill"></span></span></a>
+    <a href="#top" class="brand" aria-label="צליל העמק – לראש העמוד"><img src="logo-dark.webp" alt="צליל העמק – שירותי הגברה ותאורה" width="640" height="553"><span class="brand-bump" aria-hidden="true"><svg class="shade" viewBox="0 0 230 48" preserveAspectRatio="none"><defs><filter id="bumpBlur" filterUnits="userSpaceOnUse" x="-4100" y="-80" width="8430" height="200"><feGaussianBlur stdDeviation="7"/></filter><mask id="bumpMask" maskUnits="userSpaceOnUse" x="-4100" y="0" width="8430" height="120"><rect x="-4100" y="0" width="8430" height="120" fill="#fff"/><path d="M0 0 C52 0 46 48 115 48 C184 48 178 0 230 0 Z" fill="#000"/></mask></defs><g mask="url(#bumpMask)"><path d="M-4000 -40 V0 H0 C52 0 46 48 115 48 C184 48 178 0 230 0 H4230 V-40 Z" transform="translate(0 7)" fill="rgba(0,0,0,.42)" filter="url(#bumpBlur)"/></g></svg><span class="fill"></span></span></a>
     <nav class="nav" aria-label="ניווט">
       <a href="#services">שירותים</a>
       <a href="#rental">השכרת ציוד</a>
